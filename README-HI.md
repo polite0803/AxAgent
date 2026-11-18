@@ -1,5 +1,8 @@
 # AxAgent
 
+> [!IMPORTANT]
+> **यह रिपॉज़िटरी अब अनुरक्षित नहीं है। सभी फ़ीचर अपडेट अब डाउनस्ट्रीम रिपॉज़िटरी में स्थानांतरित कर दिए गए हैं: [https://github.com/polite0803/AxInvest](https://github.com/polite0803/AxInvest).**
+
 [![Release](https://img.shields.io/github/v/release/polite0803/AxAgent?style=flat-square)](https://github.com/polite0803/AxAgent/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/polite0803/AxAgent/release.yml?style=flat-square)](https://github.com/polite0803/AxAgent/actions)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-blue?style=flat-square)

@@ -1,5 +1,8 @@
 # AxAgent
 
+> [!IMPORTANT]
+> **이 저장소는 더 이상 유지 관리되지 않습니다. 모든 기능 업데이트는 다운스트림 저장소로 이전되었습니다: [https://github.com/polite0803/AxInvest](https://github.com/polite0803/AxInvest).**
+
 [![Release](https://img.shields.io/github/v/release/polite0803/AxAgent?style=flat-square)](https://github.com/polite0803/AxAgent/releases)
 [![Build](https://img.shields.io/github/actions/workflow/status/polite0803/AxAgent/release.yml?style=flat-square)](https://github.com/polite0803/AxAgent/actions)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-blue?style=flat-square)
